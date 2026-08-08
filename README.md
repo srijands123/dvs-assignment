@@ -2,6 +2,8 @@
 
 Data Visualization and Storytelling (DVS) assignment dashboard built with [Streamlit](https://streamlit.io/).
 
+A live deployment is available at: https://2025em1300308-dvs-assignment.streamlit.app/
+
 ## Prerequisites
 
 - [uv](https://docs.astral.sh/uv/) (>= 0.4) installed on your machine.
