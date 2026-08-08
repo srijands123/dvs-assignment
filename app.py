@@ -503,8 +503,8 @@ st.sidebar.markdown("### Submission Details")
 
 st.sidebar.markdown("""
 <div style="line-height: 1.6;">
-    <b>Student Name:</b> Varun Chaudhary<br>
-    <b>BITS Roll Number / ID:</b> 2025em1300204<br>
+    <b>Student Name:</b> Srijan Delampady <br>
+    <b>BITS Roll Number / ID:</b>2025em1300308<br>
     <b>Submission Date:</b> 8 August 2026
 </div>
 """, unsafe_allow_html=True)
